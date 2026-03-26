@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+
+# Streamlit / logs
+.streamlit/secrets.toml
+*.log
+
+# Data cache outputs
+# Keep the directory, ignore generated parquet files by default
+!data/cache/.gitkeep
+!data/cache/README.md
+data/cache/*.parquet
+data/cache/aggregates/*.parquet
+subunit_tracking_clean/
